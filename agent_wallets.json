@@ -1,0 +1,23 @@
+{
+  "Zer0_bitcoin": {
+    "agent_id": "Zer0",
+    "currency": "bitcoin",
+    "address": "cff300b5dbe477efaa72b521e4ad4a789ea2271f",
+    "balance": 0.0,
+    "transaction_count": 0
+  },
+  "Zer0_ethereum": {
+    "agent_id": "Zer0",
+    "currency": "ethereum",
+    "address": "ba0186d8610b0042a15df8c72a6958c7d7547ea3",
+    "balance": 0.0,
+    "transaction_count": 0
+  },
+  "Zer0_monero": {
+    "agent_id": "Zer0",
+    "currency": "monero",
+    "address": "ad14bfe6d313d748054acc1d578d2464d586782a",
+    "balance": 0.0,
+    "transaction_count": 0
+  }
+}

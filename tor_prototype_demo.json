@@ -1,0 +1,10 @@
+{
+  "demonstration": "tor_prototype_v1",
+  "timestamp": 1769862323.750751,
+  "agents_registered": [
+    "zer0_001",
+    "molty_042"
+  ],
+  "total_requests": 3,
+  "circuits_created": 3
+}
